@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff7fa">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Just You & Me 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="orb orb-a"></div><div class="orb orb-b"></div>
+
+  <main class="app">
+    <header class="topbar">
+      <button class="back" id="backBtn" aria-label="Go back">←</button>
+      <div class="brand">for you <span>♡</span></div>
+      <div class="progress"><i id="progressFill"></i></div>
+    </header>
+
+    <section class="page active" id="page1">
+      <div class="hero-heart">♡</div>
+      <p class="eyebrow">ISHUUU</p>
+      <h1>Would you go<br><em>on a date</em> with me?</h1>
+      <p class="sub">Just two people, some good food, and hopefully a lot of laughing. 🫶</p>
+      <div class="choice-area">
+        <button class="primary big" id="yesBtn">Yes, obviously 💗</button>
+        <button class="no-btn" id="noBtn">No 🙈</button>
+      </div>
+      <p class="tiny">P.S. the pink button is definitely the better choice.</p>
+      <div class="maker">made with love by <b>Adhi</b> ♡</div>
+    </section>
+
+    <section class="page" id="page2">
+      <p class="eyebrow">Step 01 · important stuff</p>
+      <h2>Okayyy, what are<br><em>we eating?</em> 🍜</h2>
+      <p class="sub">Pick as many as you want. I'm not judging.</p>
+
+      <div class="search"><span>⌕</span><input id="foodSearch" placeholder="Search food..." autocomplete="off"></div>
+      <div class="chips" id="foodFilters">
+        <button class="chip active" data-filter="all">Everything</button>
+        <button class="chip" data-filter="indian">Indian</button>
+        <button class="chip" data-filter="fast">Fast food</button>
+        <button class="chip" data-filter="asian">Asian</button>
+        <button class="chip" data-filter="dessert">Dessert</button>
+        <button class="chip" data-filter="drinks">Drinks</button>
+      </div>
+      <div class="food-grid" id="foodGrid"></div>
+
+      <div class="sticky-action">
+        <div><b id="foodCount">0</b> selected</div>
+        <button class="primary" id="foodNext">Continue →</button>
+      </div>
+      <div class="maker">made with love by <b>Adhi</b> ♡</div>
+    </section>
+
+    <section class="page" id="page3">
+      <p class="eyebrow">Step 02 · little details</p>
+      <h2>When should we<br><em>make it happen?</em> ✨</h2>
+      <p class="sub">You choose the day, part of the day, and exact time.</p>
+
+      <div class="option-card">
+        <label>Date</label>
+        <input type="date" id="dateInput">
+      </div>
+
+      <div class="option-card">
+        <label>Part of the day</label>
+        <div class="period-grid">
+          <button class="period active" data-period="Morning"><span>🌤️</span><b>Morning</b><small>8 AM – 12 PM</small></button>
+          <button class="period" data-period="Afternoon"><span>☀️</span><b>Afternoon</b><small>12 PM – 5 PM</small></button>
+          <button class="period" data-period="Evening"><span>🌙</span><b>Evening</b><small>5 PM – 10 PM</small></button>
+        </div>
+      </div>
+
+      <div class="option-card">
+        <label>Exact time</label>
+        <input type="time" id="timeInput" value="10:00">
+        <p class="helper">Pick any time you like. 💗</p>
+      </div>
+
+      <div class="option-card">
+        <label>Dress code</label>
+        <div class="dress-grid">
+          <button class="dress active">✨ Cute</button>
+          <button class="dress">🖤 Casual</button>
+          <button class="dress">🤍 Whatever</button>
+        </div>
+      </div>
+
+      <button class="primary full" id="planNext">Next →</button>
+      <div class="maker">made with love by <b>Adhi</b> ♡</div>
+    </section>
+
+    <section class="page" id="page4">
+      <p class="eyebrow">Step 03 · one last thing</p>
+      <h2>Choose the<br><em>vibe</em> 🌙</h2>
+      <p class="sub">What sounds most like your perfect date?</p>
+
+      <div class="vibe-list">
+        <button class="vibe active"><span>🍽️</span><b>Dinner & chill</b><small>Good food + better conversation</small><i>✓</i></button>
+        <button class="vibe"><span>🎬</span><b>Movie & snacks</b><small>Something fun after dinner</small><i>✓</i></button>
+        <button class="vibe"><span>🌆</span><b>Walk & dessert</b><small>Just vibes and sweet things</small><i>✓</i></button>
+        <button class="vibe"><span>🎡</span><b>Surprise me</b><small>You choose, I trust you</small><i>✓</i></button>
+      </div>
+
+      <div class="note">
+        <span>💌</span>
+        <textarea id="noteInput" maxlength="180" placeholder="Anything you want to tell Adhi? (optional)"></textarea>
+      </div>
+
+      <button class="primary full" id="finishBtn">See our date card 💗</button>
+      <div class="maker">made with love by <b>Adhi</b> ♡</div>
+    </section>
+
+    <section class="page final-page" id="page5">
+      <div class="confetti">✦　♡　✦　♡　✦</div>
+      <div class="success-heart">♥</div>
+      <p class="eyebrow">IT'S A DATE</p>
+      <h1>Yay. You said<br><em>yes. 🥹</em></h1>
+      <p class="sub">Now tell Adhi what you actually want.</p>
+
+      <div class="ticket">
+        <div class="ticket-top"><span>DATE CARD</span><strong>♡</strong></div>
+        <div class="ticket-title">Our little plan</div>
+        <div class="summary-row"><span>📅</span><div><small>DATE</small><b id="summaryDate">Whenever you say</b></div></div>
+        <div class="summary-row"><span>⏰</span><div><small>TIME</small><b id="summaryTime">10:00 AM · Morning</b></div></div>
+        <div class="summary-row"><span>🍴</span><div><small>FOOD</small><b id="summaryFood">You choose 😉</b></div></div>
+        <div class="summary-row"><span>✨</span><div><small>VIBE</small><b id="summaryVibe">Dinner & chill</b></div></div>
+        <div class="summary-row"><span>👗</span><div><small>DRESS</small><b id="summaryDress">✨ Cute</b></div></div>
+      </div>
+
+      <div class="opinion-wrap">
+        <p class="eyebrow left">YOUR OPINION 💌</p>
+        <h3>What do you want<br>for the date?</h3>
+        <div class="opinion-grid">
+          <button class="opinion active" data-opinion="Adhi plans everything 💗"><span>🎀</span><b>You plan it</b><small>Surprise me!</small></button>
+          <button class="opinion" data-opinion="Let's decide together 🤝"><span>🤝</span><b>Decide together</b><small>We choose together</small></button>
+          <button class="opinion" data-opinion="I have a place in mind 👀"><span>👀</span><b>I have a place</b><small>I'll tell you</small></button>
+          <button class="opinion" data-opinion="Keep it simple & cute 🌷"><span>🌷</span><b>Simple & cute</b><small>Nothing too fancy</small></button>
+        </div>
+        <textarea id="opinionInput" maxlength="180" placeholder="Anything else you want Adhi to know? 💭"></textarea>
+      </div>
+
+      <button class="primary full share-btn" id="shareBtn">Share date card to Adhi 💌</button>
+      <p class="share-status" id="shareStatus">Your choices will be included. Instagram opens after sharing.</p>
+      <div class="maker">made with love by <b>Adhi</b> ♡</div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
